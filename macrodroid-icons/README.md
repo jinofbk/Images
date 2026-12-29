@@ -37,6 +37,7 @@
 | 음표 기록 | `https://raw.githubusercontent.com/jinofbk/Images/main/macrodroid-icons/practice-log.png` |
 | 방해금지 끔 | `https://raw.githubusercontent.com/jinofbk/Images/main/macrodroid-icons/quiet-off.png` |
 | 신문 | `https://raw.githubusercontent.com/jinofbk/Images/main/macrodroid-icons/news.png` |
+| 신분증(직접 그림) | `https://raw.githubusercontent.com/jinofbk/Images/main/macrodroid-icons/my-info.png` |
 
 ## 출처와 라이선스
 
